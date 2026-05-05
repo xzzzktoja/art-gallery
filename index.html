@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Арт-Галерея</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Арт-Галерея</h1>
+    <p>Ваша персональная коллекция изображений</p>
+  </header>
+
+  <main class="main">
+    <div class="toolbar">
+      <button id="btnShowForm" class="btn btn-primary">+ Добавить</button>
+      <div class="filters">
+        <select id="filterCategory">
+          <option value="all">Все категории</option>
+          <option value="Природа">Природа</option>
+          <option value="Архитектура">Архитектура</option>
+          <option value="Абстракция">Абстракция</option>
+        </select>
+        <select id="sortField">
+          <option value="date">По дате</option>
+          <option value="title">По названию</option>
+        </select>
+        <select id="sortOrder">
+          <option value="desc">Сначала новые</option>
+          <option value="asc">Сначала старые</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="galleryGrid" class="gallery-grid"></div>
+  </main>
+
+  <!-- Форма добавления -->
+  <div id="formOverlay" class="overlay">
+    <div class="form-container">
+      <h2>Новое изображение</h2>
+      <form id="addForm">
+        <input type="text" id="inputTitle" placeholder="Название *" required>
+        <input type="text" id="inputAuthor" placeholder="Автор">
+        <select id="inputCategory">
+          <option value="Природа">Природа</option>
+          <option value="Архитектура">Архитектура</option>
+          <option value="Абстракция">Абстракция</option>
+        </select>
+        <input type="url" id="inputImageUrl" placeholder="URL изображения *" required>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Добавить</button>
+          <button type="button" id="btnCancel" class="btn">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Лайтбокс -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content lightbox-img" src="" alt="">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Арт-Галерея. Курсовая работа.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
